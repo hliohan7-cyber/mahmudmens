@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mahmud Kişi Geyimləri — gündəlik və klassik kişi geyimləri.">
+<title>Mahmud | Kişi Geyimləri</title>
+<style>
+:root{--ink:#101114;--gold:#e8b84d;--orange:#f16a36;--cream:#fff8ed;--muted:#777;--line:#eee4d6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{text-decoration:none;color:inherit}button{font:inherit;cursor:pointer}
+.topbar{background:#111;color:#f8e9c9;text-align:center;padding:9px 12px;font-size:12px;letter-spacing:1.5px}
+header{position:sticky;top:0;z-index:10;background:#fffdf9eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:900;letter-spacing:1px;font-size:21px}.brand span{color:var(--orange)}
+nav{display:flex;gap:25px;font-size:13px;font-weight:700}nav a:hover{color:var(--orange)}
+.navright{display:flex;align-items:center;gap:12px}.pill{border:0;border-radius:30px;padding:11px 17px;background:var(--ink);color:white;font-weight:700;font-size:12px}
+.hero{background:linear-gradient(115deg,#171719 0%,#28201b 58%,#56301e 100%);color:white;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #e8b84d55;border-radius:50%;right:-100px;top:-130px;box-shadow:0 0 0 45px #e8b84d0b,0 0 0 95px #e8b84d08}
+.hero-inner{max-width:1200px;margin:auto;padding:85px 22px 90px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-3px;margin:18px 0}.hero p{color:#ddd0c1;line-height:1.7;max-width:480px;font-size:15px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn-gold{background:var(--gold);color:#171717;border:0;border-radius:4px;padding:15px 22px;font-weight:800}.btn-outline{background:transparent;color:white;border:1px solid #ffffff70;border-radius:4px;padding:14px 22px;font-weight:700}
+ .hero-art{min-height:390px;display:flex;align-items:center;justify-content:center;position:relative}
+.hero-photo{width:100%;height:390px;object-fit:cover;object-position:center;border-radius:12px;border:1px solid #e8b84d66;box-shadow:0 24px 60px #0008}
+.art-tag{position:absolute;right:-8px;bottom:20px;background:var(--gold);color:#171717;padding:15px 18px;font-weight:900;transform:rotate(-4deg);font-size:13px;box-shadow:0 8px 24px #0005}
+.wrap{max-width:1200px;margin:auto;padding:65px 22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-head h2{font-size:32px;margin:8px 0 0;letter-spacing:-1px}.section-head p{color:var(--muted);font-size:13px}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:24px}.filter{background:white;border:1px solid var(--line);border-radius:30px;padding:9px 15px;font-size:12px;font-weight:700}.filter.active,.filter:hover{background:var(--ink);color:white;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:white;transition:.2s}.product:hover{transform:translateY(-4px);box-shadow:0 12px 30px #17171712}
+.product-art{height:220px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.product-art .shape{width:115px;height:165px;border-radius:55px 55px 12px 12px;position:relative;box-shadow:15px 16px 25px #0002}
+.product-art .shape:before{content:"";position:absolute;top:-20px;left:38px;width:40px;height:50px;background:inherit;filter:brightness(1.1);border-radius:7px}
+.product-art .shape:after{content:"";position:absolute;top:5px;left:50%;height:140px;border-left:2px solid #ffffff50}
+.art1{background:#f1e5d4}.art1 .shape{background:#26384c;clip-path:polygon(18% 0,42% 0,50% 9%,58% 0,82% 0,100% 100%,0 100%)}
+.art2{background:#e8edf0}.art2 .shape{background:#c5c9ce;clip-path:polygon(15% 0,85% 0,100% 100%,0 100%)}
+.art3{background:#eee2d8}.art3 .shape{background:#6a352b;clip-path:polygon(18% 0,42% 0,50% 9%,58% 0,82% 0,100% 100%,0 100%)}
+.art4{background:#e8e3d7}.art4 .shape{background:#25272b;clip-path:polygon(15% 0,85% 0,100% 100%,0 100%)}
+.art5{background:#e8e9e4}.art5 .shape{background:#687c69;clip-path:polygon(18% 0,42% 0,50% 9%,58% 0,82% 0,100% 100%,0 100%)}
+.art6{background:#e9dfd1}.art6 .shape{background:#ad8657;clip-path:polygon(18% 0,42% 0,50% 9%,58% 0,82% 0,100% 100%,0 100%)}
+.art7{background:#e6e0da}.art7 .shape{background:#1b2029;clip-path:polygon(15% 0,85% 0,100% 100%,0 100%)}
+.art8{background:#f0e6d8}.art8 .shape{background:#a33e2d;clip-path:polygon(18% 0,42% 0,50% 9%,58% 0,82% 0,100% 100%,0 100%)}
+.tag{position:absolute;top:12px;left:12px;background:white;padding:6px 9px;border-radius:3px;font-size:10px;font-weight:800}
+.pinfo{padding:15px}.pinfo small{color:var(--muted);font-size:11px}.pinfo h3{font-size:15px;margin:7px 0}.price{font-weight:900;font-size:17px}.old{color:#aaa;text-decoration:line-through;font-size:12px;margin-left:6px}.buy{width:100%;margin-top:12px;background:#111;color:white;border:0;border-radius:4px;padding:11px;font-size:12px;font-weight:800}.buy:hover{background:var(--orange)}
+.features{background:var(--cream)}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:25px;background:white;border:1px solid var(--line);border-radius:8px}.feature .ico{font-size:27px}.feature h3{font-size:16px}.feature p{font-size:13px;line-height:1.6;color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about-visual{min-height:300px;border-radius:10px;background:linear-gradient(135deg,#edc36d,#f16a36);display:flex;align-items:center;justify-content:center;color:#1b1714;font-weight:900;font-size:clamp(35px,5vw,60px);text-align:center;padding:25px;letter-spacing:-2px;position:relative;overflow:hidden}.about-visual:after{content:"";position:absolute;inset:0;background:url("assets/mahmud-hero.png") center 42%/cover;opacity:.24;mix-blend-mode:multiply}.about-visual{isolation:isolate}.about-visual span{position:relative;z-index:1}.about p{color:var(--muted);line-height:1.8;font-size:14px}
+footer{background:#111;color:white;padding:40px 22px}.foot{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot p{color:#aaa;font-size:12px}
+.chat-launch{position:fixed;right:20px;bottom:20px;z-index:20;border:0;border-radius:50px;background:var(--orange);color:white;padding:14px 18px;font-weight:800;box-shadow:0 8px 25px #0003}
+.chatbox{display:none;position:fixed;right:20px;bottom:82px;width:min(350px,calc(100vw - 40px));height:440px;background:white;z-index:21;border-radius:14px;box-shadow:0 15px 55px #0003;overflow:hidden;border:1px solid var(--line)}
+.chatbox.open{display:flex;flex-direction:column}.chathead{background:#171719;color:white;padding:17px;font-weight:800;display:flex;justify-content:space-between}.chathead small{display:block;color:#e8b84d;font-size:10px;margin-top:4px}.chatmessages{padding:15px;overflow:auto;flex:1;background:#faf8f4}.msg{padding:10px 12px;border-radius:12px;background:white;margin:0 0 10px;max-width:88%;font-size:12px;line-height:1.5}.msg.user{background:#fce8d7;margin-left:auto}.chatinput{display:flex;padding:10px;border-top:1px solid var(--line);gap:7px}.chatinput input{flex:1;min-width:0;border:1px solid var(--line);border-radius:20px;padding:10px;font-size:12px}.chatinput button{border:0;background:var(--orange);color:white;border-radius:20px;padding:0 14px}
+@media(max-width:850px){nav{display:none}.hero-inner{grid-template-columns:1fr;padding-top:60px}.hero-art{min-height:300px}.hero-photo{height:300px}.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
+@media(max-width:480px){.nav{padding:13px 15px}.brand{font-size:17px}.navright .pill{padding:9px 11px}.wrap{padding:48px 15px}.grid{gap:10px}.product-art{height:170px}.product-art .shape{transform:scale(.8)}.pinfo{padding:11px}.section-head h2{font-size:26px}.feature-grid{grid-template-columns:1fr}.hero-inner{padding-left:18px;padding-right:18px}.hero-art{min-height:270px}.hero-photo{height:270px}}
+</style>
+</head>
+<body>
+<div class="topbar">MAHMUD MEN’S STYLE · DEMO ONLAYN MAĞAZA · NÜMUNƏ QİYMƏTLƏR</div>
+<header><div class="nav">
+<a class="brand" href="#">MAHMUD<span>.</span></a>
+<nav><a href="#mehsullar">Məhsullar</a><a href="#xidmetler">Xidmətlər</a><a href="#haqqimizda">Haqqımızda</a><a href="#elaqe">Əlaqə</a></nav>
+<div class="navright"><a class="pill" href="#mehsullar">Kolleksiyaya bax</a></div>
+</div></header>
+<section class="hero"><div class="hero-inner">
+<div><div class="eyebrow">MAHMUD KİŞİ GEYİMLƏRİ</div><h1>Stilin<br><span style="color:var(--gold)">sənin</span><br>imzandır.</h1>
+<p>Gündəlik rahatlıqdan xüsusi günlərin zərifliyinə qədər. Öz tərzini seç, fərqini göstər.</p>
+<div class="actions"><a class="btn-gold" href="#mehsullar">Məhsulları kəşf et →</a><a class="btn-outline" href="#elaqe">Bizimlə əlaqə</a></div></div>
+<div class="hero-art"><img class="hero-photo" src="assets/mahmud-hero.png" alt="Mahmud kişi geyimləri üçün premium kişi moda fotosessiyası"><div class="art-tag">ÖZ TƏRZİNİ YARAT</div></div>
+</div></section>
+<section class="wrap" id="mehsullar">
+<div class="section-head"><div><div class="eyebrow" style="color:var(--orange)">SEÇİLMİŞ KOLLEKSİYA</div><h2>Yeni favoritlərin</h2></div><p>Qiymətlər nümunədir · AZN</p></div>
+<div class="filters">
+<button class="filter active" data-cat="all">Hamısı</button><button class="filter" data-cat="Köynək">Köynəklər</button><button class="filter" data-cat="Şalvar">Şalvarlar</button><button class="filter" data-cat="Gödəkçə">Gödəkçələr</button><button class="filter" data-cat="Ayaqqabı">Ayaqqabılar</button>
+</div>
+<div class="grid" id="products">
+<article class="product" data-cat="Köynək"><div class="product-art art1"><span class="tag">ÇOX SATILAN</span><div class="shape"></div></div><div class="pinfo"><small>KÖYNƏK</small><h3>Klassik navy köynək</h3><span class="price">49 AZN</span><button class="buy" onclick="order('Klassik navy köynək — 49 AZN')">Sifariş et</button></div></article>
+<article class="product" data-cat="Şalvar"><div class="product-art art2"><span class="tag">YENİ</span><div class="shape"></div></div><div class="pinfo"><small>ŞALVAR</small><h3>Gündəlik slim şalvar</h3><span class="price">59 AZN</span><button class="buy" onclick="order('Gündəlik slim şalvar — 59 AZN')">Sifariş et</button></div></article>
+<article class="product" data-cat="Köynək"><div class="product-art art3"><div class="shape"></div></div><div class="pinfo"><small>KÖYNƏK</small><h3>Premium bordo köynək</h3><span class="price">55 AZN</span><button class="buy" onclick="order('Premium bordo köynək — 55 AZN')">Sifariş et</button></div></article>
+<article class="product" data-cat="Gödəkçə"><div class="product-art art4"><span class="tag">KLASSİK</span><div class="shape"></div></div><div class="pinfo"><small>GÖDƏKÇƏ</small><h3>Minimal qara gödəkçə</h3><span class="price">129 AZN</span><button class="buy" onclick="order('Minimal qara gödəkçə — 129 AZN')">Sifariş et</button></div></article>
+<article class="product" data-cat="Köynək"><div class="product-art art5"><div class="shape"></div></div><div class="pinfo"><small>KÖYNƏK</small><h3>Casual yaşıl köynək</h3><span class="price">45 AZN</span><button class="buy" onclick="order('Casual yaşıl köynək — 45 AZN')">Sifariş et</button></div></article>
+<article class="product" data-cat="Ayaqqabı"><div class="product-art art6"><div class="shape"></div></div><div class="pinfo"><small>AYAQQABI</small><h3>Klassik gündəlik ayaqqabı</h3><span class="price">89 AZN</span><button class="buy" onclick="order('Klassik gündəlik ayaqqabı — 89 AZN')">Sifariş et</button></div></article>
+<article class="product" data-cat="Şalvar"><div class="product-art art7"><div class="shape"></div></div><div class="pinfo"><small>ŞALVAR</small><h3>Qara klassik şalvar</h3><span class="price">65 AZN</span><button class="buy" onclick="order('Qara klassik şalvar — 65 AZN')">Sifariş et</button></div></article>
+<article class="product" data-cat="Gödəkçə"><div class="product-art art8"><span class="tag">TREND</span><div class="shape"></div></div><div class="pinfo"><small>GÖDƏKÇƏ</small><h3>Urban yüngül gödəkçə</h3><span class="price">99 AZN</span><button class="buy" onclick="order('Urban yüngül gödəkçə — 99 AZN')">Sifariş et</button></div></article>
+</div></section>
+<section class="features" id="xidmetler"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow" style="color:var(--orange)">MAHMUD FƏRQİ</div><h2>Alış-veriş daha rahat</h2></div></div>
+<div class="feature-grid"><div class="feature"><div class="ico">💬</div><h3>WhatsApp sifarişi</h3><p>Bəyəndiyin məhsulu seç, bir kliklə WhatsApp üzərindən sifariş sorğusu göndər.</p></div><div class="feature"><div class="ico">📏</div><h3>Ölçü dəstəyi</h3><p>Ölçü seçimi və uyğun model barədə mağaza komandamızdan kömək al.</p></div><div class="feature"><div class="ico">✨</div><h3>Stil məsləhəti</h3><p>Gündəlik və klassik görünüşünü tamamlamaq üçün məhsul tövsiyələri əldə et.</p></div></div>
+</div></section>
+<section class="wrap about" id="haqqimizda"><div class="about-visual">MAHMUD<br><span style="font-size:.42em;letter-spacing:5px">MEN'S STYLE</span></div><div><div class="eyebrow" style="color:var(--orange)">HAQQIMIZDA</div><h2 style="font-size:34px;letter-spacing:-1px">Sadəcə geyim deyil.<br>Özünəinamdır.</h2><p>Mahmud Kişi Geyimləri kişilərin gündəlik və xüsusi anlarda öz tərzini rahatlıqla ifadə etməsi üçün yaradılmış mağaza konseptidir. Kolleksiyamızı, ölçüləri və mövcudluğu mağazamızla əlaqə saxlayaraq dəqiqləşdirə bilərsən.</p><a class="btn-gold" href="#elaqe" style="display:inline-block">Əlaqə saxla</a></div></section>
+<footer id="elaqe"><div class="foot"><div><div class="brand">MAHMUD<span>.</span></div><p>Kişi geyimlərində öz imzanı yarat.</p></div><div><b>Əlaqə</b><p>WhatsApp: nömrə əlavə olunmalıdır</p><p>Ünvan: mağaza ünvanı əlavə olunmalıdır</p></div><div><b>İş saatları</b><p>Hər gün · iş saatlarını dəqiqləşdirin</p><p>© 2026 Mahmud Kişi Geyimləri</p></div></div></footer>
+
+<button class="chat-launch" onclick="toggleChat()">✦ AI köməkçi</button>
+<div class="chatbox" id="chatbox"><div class="chathead"><div>Mahmud köməkçi<small>İlkin demo · avtomatik cavablar</small></div><button onclick="toggleChat()" style="background:none;color:white;border:0;font-size:20px">×</button></div><div class="chatmessages" id="chatmessages"><div class="msg">Salam! 👋 Mahmud Kişi Geyimlərinə xoş gəlmisən. Məhsul, qiymət və sifariş barədə nə bilmək istəyirsən?</div></div><div class="chatinput"><input id="chattext" placeholder="Mesajını yaz..." onkeydown="if(event.key==='Enter')sendChat()"><button onclick="sendChat()">Göndər</button></div></div>
+<script>
+const WHATSAPP_NUMBER = ""; // Beynəlxalq formatda nömrə əlavə edin, məsələn: 994501234567
+function order(product){
+ const msg="Salam! Bu məhsulu sifariş etmək istəyirəm: "+product+". Zəhmət olmasa, ölçü və mövcudluq barədə məlumat verin.";
+ if(!WHATSAPP_NUMBER){alert("WhatsApp nömrəsi hələ əlavə edilməyib. Sayt sahibindən nömrəni daxil etməsini xahiş edin.\n\nSifariş: "+product);return;}
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
+}
+document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{
+ document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));btn.classList.add("active");
+ document.querySelectorAll(".product").forEach(p=>p.style.display=(btn.dataset.cat==="all"||p.dataset.cat===btn.dataset.cat)?"":"none");
+}));
+function toggleChat(){document.getElementById("chatbox").classList.toggle("open");}
+function sendChat(){
+ const input=document.getElementById("chattext"), text=input.value.trim();if(!text)return;
+ addMsg(text,"user");input.value="";
+ const q=text.toLocaleLowerCase("az");
+ let answer="Sizə kömək etməkdən məmnun olarıq! Dəqiq məlumat üçün WhatsApp vasitəsilə mağaza ilə əlaqə saxlaya bilərsiniz.";
+ if(q.includes("qiym")||q.includes("neçə")||q.includes("ne qeder")) answer="Nümunə kataloqda köynəklər 45–55 AZN, şalvarlar 59–65 AZN, gödəkçələr 99–129 AZN, ayaqqabı isə 89 AZN-dir. Bunlar demo qiymətlərdir; real qiyməti mağaza ilə dəqiqləşdirin.";
+ else if(q.includes("ölç")||q.includes("razmer")||q.includes("beden")) answer="Ölçü seçimi üçün boyunuzu, çəkinizi və adətən geyindiyiniz ölçünü yazın. Komanda sizə uyğun ölçünü dəqiqləşdirə bilər.";
+ else if(q.includes("sifariş")||q.includes("almaq")||q.includes("çatdır")) answer="Sifariş üçün məhsul kartındakı “Sifariş et” düyməsinə toxunun. WhatsApp nömrəsi qoşulduqdan sonra sifariş mesajı avtomatik hazırlanacaq.";
+ else if(q.includes("salam")) answer="Salam! 👋 Hansı məhsul və ya xidmətlə maraqlanırsınız?";
+ setTimeout(()=>addMsg(answer,"bot"),350);
+}
+function addMsg(t,type){const d=document.createElement("div");d.className="msg"+(type==="user"?" user":"");d.textContent=t;const box=document.getElementById("chatmessages");box.appendChild(d);box.scrollTop=box.scrollHeight;}
+</script>
+</body></html>
